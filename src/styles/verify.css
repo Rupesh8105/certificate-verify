@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.verify-app {
+  @apply min-h-screen bg-gradient-to-r from-blue-100 via-blue-50 to-blue-50 flex items-center justify-center p-4;
+}
+
+.verify-card {
+  @apply bg-white border-2 border-blue-200 rounded-2xl p-9 shadow-lg w-full animate-[fadeUp_0.4s_ease];
+  max-width: 440px;
+}
+
+.verify-icon {
+  @apply w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl;
+}
+
+.verify-title {
+  @apply text-2xl font-black text-slate-900 mb-1.5 text-center tracking-tight;
+}
+
+.verify-sub {
+  @apply text-sm text-slate-500 text-center mb-7 leading-relaxed;
+}
+
+.field {
+  @apply mb-5;
+}
+
+.field label {
+  @apply block text-sm text-slate-700 mb-2 font-semibold;
+}
+
+.field input {
+  @apply w-full h-12 px-4 text-sm border-2 border-blue-200 rounded-lg bg-blue-50 text-slate-900 outline-none transition-all duration-200 font-sans focus:border-blue-500 focus:shadow-md focus:bg-white placeholder:text-slate-400;
+}
+
+.btn-verify {
+  @apply w-full h-12 bg-blue-600 text-white border-none rounded-lg text-base font-bold cursor-pointer mt-1 transition-all duration-200 font-sans hover:bg-blue-700 active:scale-95;
+}
+
+.error-box {
+  @apply text-xs text-red-600 bg-red-50 px-3.5 py-2.5 rounded-lg border border-red-300 mt-3;
+}
+
+.result-card {
+  @apply bg-gradient-to-br from-blue-50 to-blue-100 border-2 border-blue-200 rounded-2xl p-6 mt-6 animate-[fadeUp_0.3s_ease];
+}
+
+.result-header {
+  @apply flex items-start justify-between mb-3.5 gap-2.5;
+}
+
+.result-course {
+  @apply text-base font-black text-slate-900;
+}
+
+.badge-valid {
+  @apply bg-green-50 text-green-600 text-xs px-3 py-1 rounded-full font-bold border border-green-300 whitespace-nowrap;
+}
+
+.result-divider {
+  @apply border-none border-t-2 border-blue-300 my-3;
+}
+
+.result-grid {
+  @apply grid grid-cols-2 gap-3.5;
+}
+
+.result-item label {
+  @apply text-xs text-blue-500 block mb-1 uppercase tracking-wider font-bold;
+}
+
+.result-item span {
+  @apply text-base text-slate-900 font-bold;
+}
+
+.btn-reset {
+  @apply w-full h-11 bg-transparent text-blue-600 border-2 border-blue-200 rounded-lg text-sm font-semibold cursor-pointer mt-3 transition-all duration-200 font-sans hover:bg-blue-50;
+}
+
+.link-explore {
+  @apply block text-center mt-4 text-sm text-blue-600 no-underline font-semibold transition-colors duration-200 cursor-pointer hover:text-blue-700 hover:underline;
+}
+
+@media (max-width: 480px) {
+  .verify-card { @apply p-6; }
+  .result-grid { @apply grid-cols-1; }
+}
